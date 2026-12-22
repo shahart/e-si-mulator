@@ -349,6 +349,20 @@ body {
   font-size: 14px;
   margin-left: 5px
 }
+.demo2-button {
+  border: 0;
+  border-radius: 5px;
+  background: var(--teal);
+  color: #fff;
+  padding: 10px 12px;
+  font: 600 11px 'DM Sans';
+  white-space: nowrap;
+  cursor: pointer
+}
+.demo2-button span {
+  font-size: 14px;
+  margin-left: 5px
+}
 .note {
   font-size: 10px;
   line-height: 1.6;

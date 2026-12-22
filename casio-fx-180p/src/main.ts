@@ -28,6 +28,20 @@ const demoSteps: ProgramStep[] = [
   '3', 'multiply', '2', 'sqrt', 'multiply', 'x', 'square', 'equals',
 ];
 
+const demo2Steps: ProgramStep[] = [
+    "kin1",
+    "add",
+    "leftParen",
+    "2",
+    "divide",
+    "kout1",
+    "rightParen",
+    "equals",
+    "divide",
+    "2",
+    "equals"
+];
+
 function byId<T extends HTMLElement>(id: string): T {
   const element = document.getElementById(id);
   if (!element) throw new Error(`Missing required element: #${id}`);
@@ -216,6 +230,13 @@ byId<HTMLInputElement>('program-file').addEventListener('change', (event) => {
 
 byId<HTMLButtonElement>('load-demo').addEventListener('click', () => {
   calculator.loadProgram('P1', demoSteps);
+  calculator.state.display = 10;
+  calculator.state.fresh = false;
+  render();
+});
+
+byId<HTMLButtonElement>('load-demo2').addEventListener('click', () => {
+  calculator.loadProgram('P2', demo2Steps);
   calculator.state.display = 10;
   calculator.state.fresh = false;
   render();
